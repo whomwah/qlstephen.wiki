@@ -1,3 +1,3 @@
 Welcome to the qlstephen wiki!
 
-[Extras](extras)
+[Extras](/extras)
